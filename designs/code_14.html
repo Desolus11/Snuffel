@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Snuffel Snoetjes - Customers</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2bee9d",
+            "background-light": "#f6f8f7",
+            "background-dark": "#10221a",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root">
+<div class="flex flex-1">
+<!-- SideNavBar -->
+<aside class="flex h-screen min-h-full flex-col justify-between border-r border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-4 w-64 shrink-0 sticky top-0">
+<div class="flex flex-col gap-8">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Snuffel Snoetjes logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBf8eT-txH57uwlOub9an3zU-rjB7uv4WcPKGEi06v4G5uTD4cmNPu8exj2AWeAlWiHPZGYwBpNtn8NXpCwbZBwidvNOf4YKV4bm-vh9aECsqyWVOlc46pNXxo0fWnMhLpJr8OoLgLSwefimuLUbQpSOPWdr5tFFrLF2Q_-3T7x9UnF_Na14fmGN6c8zKEWtGQUlswNg_mT5lgrW71lOYgHb1QpJgHDogyW71yQxwROtFmsfuZVQyOUbabyrwfzv_wNL9xNs_P0lQ");'></div>
+<div class="flex flex-col">
+<h1 class="text-gray-900 dark:text-white text-base font-bold leading-normal">Snuffel Snoetjes</h1>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Staff Dashboard</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined text-gray-700 dark:text-gray-300">dashboard</span>
+<p class="text-gray-700 dark:text-gray-300 text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined text-gray-700 dark:text-gray-300">calendar_month</span>
+<p class="text-gray-700 dark:text-gray-300 text-sm font-medium leading-normal">Calendar</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20" href="#">
+<span class="material-symbols-outlined text-primary font-bold">group</span>
+<p class="text-primary text-sm font-bold leading-normal">Customers</p>
+</a>
+</nav>
+</div>
+<div class="flex items-center gap-3 p-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Staff member avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCDrT__hVag_CFpkSDmT1nP0q1C2mo79ryedpjFHRh38SZw7jDomW3zpxPm0K3CVLqf9FCSCpSN-LlUwfajl0tN76fKlrR0lCYv5YDqJMhNGmizNxCUA8a44yETMYFIISvW3npNTwwdLGbYcWjm3-e-vdWAKQd_DtnDHE2Vf3InsobsrYo06AffFeLJE-WM2TcgEDBAgUENnSyN5kcUA0kfr4QtmiGcvjB07pNS9dhcYxw0fsmV0ViJJSx5IMJz1SPh2vywNC4qSQ");'></div>
+<div class="flex flex-col">
+<p class="text-gray-900 dark:text-white text-sm font-medium leading-normal">Alex Johnson</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-normal leading-normal">Groomer</p>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-6 lg:p-10">
+<div class="mx-auto max-w-4xl">
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between items-center gap-4 mb-6">
+<h1 class="text-gray-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Customers</h1>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary text-gray-900 text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90">
+<span class="material-symbols-outlined mr-2">add</span>
+<span class="truncate">Add New Customer</span>
+</button>
+</div>
+<!-- Search & Filters -->
+<div class="flex flex-col gap-4 mb-6">
+<!-- SearchBar -->
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="text-gray-500 dark:text-gray-400 flex border-none bg-white dark:bg-gray-900 items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-white dark:bg-gray-900 h-full placeholder:text-gray-500 dark:placeholder:text-gray-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search by owner or dog name..." value=""/>
+</div>
+</label>
+<!-- Chips -->
+<div class="flex gap-2 flex-wrap">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-gray-900 px-3 hover:bg-gray-50 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-gray-700 dark:text-gray-300 text-lg">sort_by_alpha</span>
+<p class="text-gray-700 dark:text-gray-300 text-sm font-medium leading-normal">Sort A-Z</p>
+<span class="material-symbols-outlined text-gray-700 dark:text-gray-300 text-lg">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-gray-900 px-3 hover:bg-gray-50 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-red-500 text-lg">ecg_heart</span>
+<p class="text-gray-700 dark:text-gray-300 text-sm font-medium leading-normal">Has Allergies</p>
+<span class="material-symbols-outlined text-gray-700 dark:text-gray-300 text-lg">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-gray-900 px-3 hover:bg-gray-50 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-yellow-500 text-lg">priority_high</span>
+<p class="text-gray-700 dark:text-gray-300 text-sm font-medium leading-normal">Behavior Warning</p>
+<span class="material-symbols-outlined text-gray-700 dark:text-gray-300 text-lg">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Customer List -->
+<div class="flex flex-col gap-3">
+<!-- ListItem 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-900 p-4 min-h-[72px] justify-between rounded-xl hover:shadow-md transition-shadow cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 shrink-0" data-alt="Golden Retriever named Buddy" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBfEc3aip-cnSn-YXwz9-b7_pC-rfwZGRwXipOhB3KXl4O177oxdo9ndLN_7hpEHyES6IOlo76aLjekfO2gxV3q3-CZRIqiNaJrunAOaILiVJ3C9LDtDjw7pIXQAq4F7ORlU1rq2ajdPgATCJEaekyUFMeypwzJz0QI1gkrBOXcaLT0DoXeORDQq7YxKBtjLsqVaCjANNTV0JcAjEOPp2k80GtrTQjLszOfEWv1OFS44ukAKqDbqei46wQ-QsSJatTVSHs899XWMg");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-bold leading-normal line-clamp-1">Jane Doe</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Buddy</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center gap-1 rounded-full bg-red-100 dark:bg-red-900/50 px-3 py-1">
+<span class="material-symbols-outlined text-red-600 dark:text-red-400 text-sm">ecg_heart</span>
+<p class="text-red-700 dark:text-red-300 text-xs font-medium">Allergies</p>
+</div>
+<button class="text-primary text-sm font-bold leading-normal ml-4 hidden md:block">View Profile</button>
+<span class="material-symbols-outlined text-gray-500 md:hidden">chevron_right</span>
+</div>
+</div>
+<!-- ListItem 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-900 p-4 min-h-[72px] justify-between rounded-xl hover:shadow-md transition-shadow cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 shrink-0" data-alt="Corgi named Winston" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANuJ3cOPXdjarmlgORwPx6qbkvJt9Dnre4HPRTU28TCxpEtVz3FMv6xO8VzD7vY5lGX2vnZMyou1TcggraBihELk2ZmbWK-D_BXXJ8wHe1q-7nWqd-CeTFNkVj111CL_xy9RMgtqWqjirsf6FrdoDeSvQEmDRYQmltuXfJItg39GJtGEjQqdTHHxIRN58mIYCIRSPRc7oDwPIZJJCCvu681lSqdk3eKAnXsKxbMpvCUHPuqvJalHODXJOt7btnv1Sv7hQA7M7TVQ");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-bold leading-normal line-clamp-1">John Smith</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Winston</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-primary text-sm font-bold leading-normal ml-4 hidden md:block">View Profile</button>
+<span class="material-symbols-outlined text-gray-500 md:hidden">chevron_right</span>
+</div>
+</div>
+<!-- ListItem 3 -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-900 p-4 min-h-[72px] justify-between rounded-xl hover:shadow-md transition-shadow cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 shrink-0" data-alt="Poodle named Luna" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAAcHEaYBm7khJ1iBvWnATe4DXJmupATVMKDnbUmHttq8L2j5P3t2ljL1_cwTRM2X41S59-QPRKROnMHoDslOFnaIaSZsMDwIH5xCXgACwjxo0YfC1CJLBU6O4oCrRTvbmqnd8cWqPYOZDbjkknpuyweMGa7kHclTbrKTrltmOvNwlwpWZgY93h7zQUmp285oUqWtpjzwHJDHOQOfQ6oH-aTzKGSvKBnS4qg3GTvwnufp3GMWjf4L2a-G22xiHxbiKojjTsOKnYpQ");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-bold leading-normal line-clamp-1">Maria Garcia</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Luna</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center gap-1 rounded-full bg-yellow-100 dark:bg-yellow-900/50 px-3 py-1">
+<span class="material-symbols-outlined text-yellow-600 dark:text-yellow-400 text-sm">priority_high</span>
+<p class="text-yellow-700 dark:text-yellow-300 text-xs font-medium">Nervous</p>
+</div>
+<button class="text-primary text-sm font-bold leading-normal ml-4 hidden md:block">View Profile</button>
+<span class="material-symbols-outlined text-gray-500 md:hidden">chevron_right</span>
+</div>
+</div>
+<!-- ListItem 4 -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-900 p-4 min-h-[72px] justify-between rounded-xl hover:shadow-md transition-shadow cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 shrink-0" data-alt="French Bulldog named Frank" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrxHVJ223H6FvYgM4N5ctvNdLuoO0emn43KxlB6eHB3iVSu1nEviZ3ZH8TrBlGw48rB3X2qFhYrvbZGMgLR7TXZPH8-mZ2SDZP0euK_wdLTv_Hty3f-yWHjqilwa14C0Qb6t6LEJJeM4LQZClTRNfWPqHK-2f-qnlr8R8cUjOxnwJ8rqsFecH2H0fkw-kjaItKyz5C2Dsw9dJu21TwIr9OolfQ5D86VOty-VnHgMG__hVSlZUh-cFR--sCdkayHszkAbseMSZJlA");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-bold leading-normal line-clamp-1">David Chen</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Frank</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-primary text-sm font-bold leading-normal ml-4 hidden md:block">View Profile</button>
+<span class="material-symbols-outlined text-gray-500 md:hidden">chevron_right</span>
+</div>
+</div>
+<!-- Empty State Example (can be shown conditionally) -->
+<div class="flex-col items-center justify-center gap-4 bg-white dark:bg-gray-900 p-10 min-h-[200px] rounded-xl border border-dashed border-gray-300 dark:border-gray-700 hidden">
+<span class="material-symbols-outlined text-5xl text-gray-400 dark:text-gray-500">search_off</span>
+<h3 class="text-gray-900 dark:text-white text-lg font-bold">No Snootjes Found!</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm text-center">We couldn't find any customers matching your search. <br/>Try a different name!</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>
