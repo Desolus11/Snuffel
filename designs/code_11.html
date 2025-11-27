@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Snuffel Snoetjes - Staff Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#A8D8C9",
+              "secondary": "#D2B48C",
+              "accent": "#FFFACD",
+              "background-light": "#FAF9F6",
+              "background-dark": "#10221a",
+              "text-primary": "#4A4A4A",
+              "text-secondary": "#618979",
+              "border-color": "#E0E0E0"
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-primary dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="flex h-screen min-h-full w-64 flex-col justify-between bg-white dark:bg-gray-900 p-4 border-r border-border-color dark:border-gray-700 fixed">
+<div class="flex flex-col gap-8">
+<div class="flex items-center gap-3 px-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Snuffel Snoetjes logo featuring a stylized dog" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOij_n8MhSJwfd6PH926pNuV_xiUpTTHSrPuqyRj1FnvgmCUWJ_xRczd3tsxVujTyVGIH3TLo2bkWdWzbKDUlNVs5NzcX64UttiIdy3lv8mBZ4lzuTdlUPbec0JiLk3dPC1wsiRgA5trfrND8iwL_yTmZ1M9ysaSO7xs_W3AhclfzRt2d4iTeZkQSby4dV5F5GToSOfmpqG_zAcyWxmmEYKNrj4UVpdAfUJX3MvCEo3XfCBImIMVrX_1OfjnYWH2JXK0LkRnY2GA");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-primary dark:text-white text-base font-bold leading-normal">Snuffel Snoetjes</h1>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Staff Dashboard</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 dark:bg-primary/30" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-white">dashboard</span>
+<p class="text-text-primary dark:text-white text-sm font-bold leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-gray-300">calendar_month</span>
+<p class="text-text-primary dark:text-gray-300 text-sm font-medium leading-normal">Appointments</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-gray-300">pets</span>
+<p class="text-text-primary dark:text-gray-300 text-sm font-medium leading-normal">Customers</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-gray-300">sell</span>
+<p class="text-text-primary dark:text-gray-300 text-sm font-medium leading-normal">Services &amp; Pricing</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-gray-300">settings</span>
+<p class="text-text-primary dark:text-gray-300 text-sm font-medium leading-normal">Settings</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-gray-300">logout</span>
+<p class="text-text-primary dark:text-gray-300 text-sm font-medium leading-normal">Logout</p>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="ml-64 flex-1 p-8">
+<div class="flex flex-col gap-8">
+<!-- PageHeading -->
+<header class="flex flex-wrap justify-between items-center gap-4">
+<div class="flex flex-col gap-1">
+<h1 class="text-text-primary dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Good Morning, Jane!</h1>
+<p class="text-text-secondary dark:text-gray-400 text-base font-normal leading-normal">Here's a look at what's happening today at Snuffel Snoetjes.</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="relative p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-text-primary dark:text-gray-300">notifications</span>
+<span class="absolute top-1 right-1 flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-yellow-400"></span>
+</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12 border-2 border-primary" data-alt="Profile picture of Jane" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrNTVa344yDjS_8vIWm5Y6ktDC3HTQHboO168a10QVxU-KclMHKVV7fpwsXrv2_e5QOLsmkBrBPbc29LYoA0rVPxBpXHUjNOXe6iQaud5crAVpKEgnre-Fvc44BXJgDP9F-oMOBcydqhsGIxV_5WXweHeP21HyQhahnw1__3zcMCJMoVTBPS2E3ZRYQxkXhPxWfgctJcfb8BRQJVimHU8VjHM0dIjwQvo8vidPTmQHl26Vt0rhusU8C-dVRA4TJzrIP5LyBcgBlw");'></div>
+</div>
+</header>
+<!-- Stats -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-white dark:bg-gray-900 border border-border-color dark:border-gray-700">
+<p class="text-text-primary dark:text-gray-300 text-base font-medium leading-normal">Today's Appointments</p>
+<p class="text-text-primary dark:text-white tracking-light text-4xl font-bold leading-tight">8</p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-white dark:bg-gray-900 border border-border-color dark:border-gray-700">
+<p class="text-text-primary dark:text-gray-300 text-base font-medium leading-normal">Weekly Bookings</p>
+<p class="text-text-primary dark:text-white tracking-light text-4xl font-bold leading-tight">42</p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-white dark:bg-gray-900 border border-border-color dark:border-gray-700">
+<p class="text-text-primary dark:text-gray-300 text-base font-medium leading-normal">Returning Customers</p>
+<p class="text-text-primary dark:text-white tracking-light text-4xl font-bold leading-tight">15</p>
+</div>
+</section>
+<!-- Quick Actions -->
+<section>
+<h2 class="text-text-primary dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3">Quick Actions</h2>
+<div class="flex flex-wrap gap-4">
+<button class="flex items-center justify-center gap-2 flex-1 min-w-[200px] cursor-pointer rounded-xl h-12 px-5 bg-primary text-text-primary text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="truncate">New Appointment</span>
+</button>
+<button class="flex items-center justify-center gap-2 flex-1 min-w-[200px] cursor-pointer rounded-xl h-12 px-5 bg-secondary/30 dark:bg-secondary/40 text-text-primary dark:text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-secondary/40 dark:hover:bg-secondary/50">
+<span class="material-symbols-outlined">person_add</span>
+<span class="truncate">New Customer</span>
+</button>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Upcoming Appointments -->
+<section class="lg:col-span-2">
+<h2 class="text-text-primary dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3">Upcoming Appointments</h2>
+<div class="bg-white dark:bg-gray-900 rounded-xl border border-border-color dark:border-gray-700 overflow-hidden">
+<ul class="divide-y divide-border-color dark:divide-gray-700">
+<li class="p-4 flex items-center justify-between hover:bg-gray-50 dark:hover:bg-gray-800">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Golden retriever named Buddy" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvmykl2K1DXQhqYO1o1MWidUvX3x0Nr7Hyb6y_umRZGfXN15PtrC1oQgp_MuMYCyxBV4oiGFCc-C9bzaKEGRjTaTe0P0xF1QT8FNqKtE3zNXiRAlNv8BQWlgklx74SDVAZPjkpqjHbSfSg1EFowGG5IAMzBhmnoWS7zcbHtV48cqgWXYYmbBi-ljLo5oaRCUbN7xT9p6RWAQGJVmm317NR8FXhzqLDe2FrBbZuVWuL_PEOXwLqFmpe8eSlyzSbLBnDZ7u_18QqKQ");'></div>
+<div>
+<p class="font-bold text-text-primary dark:text-white">Buddy</p>
+<p class="text-sm text-text-secondary dark:text-gray-400">Full Groom | John Doe</p>
+</div>
+</div>
+<p class="font-medium text-text-primary dark:text-gray-300">10:00 AM</p>
+</li>
+<li class="p-4 flex items-center justify-between hover:bg-gray-50 dark:hover:bg-gray-800">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="French bulldog named Luna" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0ddMV6HGGkur40sMYcVcXIXS-wXrgzibfaNByOdVk8Ku9bjwtyLeQ0x_oLPCNXSkNTGG7V3mbw26WH9S-3O23hI-irwL9C8mItvenTojzvyy8tm7pJWxcEs-IWyKC3UweQORfm8XLMRWEkMLhkTUsuON52DxB5tSDd28FWGHZBsVcGUdLwg_epXaER84hmESpTCxpeJ4lhV9czuMx8Y-yjJSBuAIIu7GQ6zWpdwu_A_jTsnVX2MxtOxn0_6miYBkboTxVTwfa1g");'></div>
+<div>
+<p class="font-bold text-text-primary dark:text-white">Luna</p>
+<p class="text-sm text-text-secondary dark:text-gray-400">Nail Trim | Jane Smith</p>
+</div>
+</div>
+<p class="font-medium text-text-primary dark:text-gray-300">11:30 AM</p>
+</li>
+<li class="p-4 flex items-center justify-between hover:bg-gray-50 dark:hover:bg-gray-800">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Corgi named Charlie" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDAy-1QS_84zlBEuJZGAsixSwBn6sz-mNU7fpXcE11tTm7nfRo_T--WFc9NXP_wXRWz6bFse3dcmxosDyEwyTu6ccoGH1ZhaQTjK8CYTLuSr5D5BbUmqqqd59bjl74rXND4XzdM54nqK441d7vno8dlSPXnRHVcKq8M7fXSHtrnfcAIVyh9edxCqxkQvejIgUuEXZW_jmDdE00V_UdjrPl9b5Y83SK2MQZ1om65kuz_b1hehCRiJA-xuF15Kzd4hWKSg4gBCClP2Q");'></div>
+<div>
+<p class="font-bold text-text-primary dark:text-white">Charlie</p>
+<p class="text-sm text-text-secondary dark:text-gray-400">Bath &amp; Brush | Mike Davis</p>
+</div>
+</div>
+<p class="font-medium text-text-primary dark:text-gray-300">1:00 PM</p>
+</li>
+</ul>
+</div>
+</section>
+<!-- Customer Insights -->
+<section>
+<h2 class="text-text-primary dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3">Customer Insights</h2>
+<div class="bg-white dark:bg-gray-900 rounded-xl p-6 border border-border-color dark:border-gray-700">
+<p class="font-medium text-text-primary dark:text-white pb-1">New vs. Returning (This Month)</p>
+<div class="flex items-end gap-3 h-48 pt-4">
+<div class="flex flex-col items-center justify-end h-full flex-1">
+<div class="w-full bg-primary" style="height: 65%;"></div>
+<p class="text-xs mt-2 text-text-secondary dark:text-gray-400">Returning</p>
+</div>
+<div class="flex flex-col items-center justify-end h-full flex-1">
+<div class="w-full bg-secondary" style="height: 35%;"></div>
+<p class="text-xs mt-2 text-text-secondary dark:text-gray-400">New</p>
+</div>
+</div>
+<div class="flex justify-around mt-4">
+<div class="text-center">
+<p class="text-lg font-bold text-text-primary dark:text-white">65%</p>
+<p class="text-sm text-text-secondary dark:text-gray-400">Returning</p>
+</div>
+<div class="text-center">
+<p class="text-lg font-bold text-text-primary dark:text-white">35%</p>
+<p class="text-sm text-text-secondary dark:text-gray-400">New</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

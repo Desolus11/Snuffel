@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Snuffel Snoetjes - Customer Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#A8D8C8",
+                        "secondary": "#D2B48C",
+                        "warning": "#FFFACD",
+                        "background-light": "#F9F9F9",
+                        "background-dark": "#10221a",
+                        "text-primary": "#4A4A4A",
+                        "text-secondary": "#6B6B6B",
+                        "border-light": "#E0E0E0"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.75rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-primary">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<div class="flex h-full min-h-screen">
+<!-- SideNavBar -->
+<aside class="flex w-64 flex-col border-r border-border-light bg-white p-4">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Profile picture of Anna Kowalski" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmptLu709Y_mpzunIz2AYZrXa5t8iFEGxoBTUDmX0RnxMPJ3kissNl3Q9MIn-HcLjpQnYBLq4Sk3PeJQYfFqQoTjgsoHrjebTeciFpgnlMIwUaMtt_ABeyIzJfOIKDWMDXbhtzzUl1Rq9-z1IUmnmhcOZFUVi5PGA1RMSoKeZ6E8Nzqi9UypEBXe2Gf_CLkF-LltKLVWSd0F2rJRVWKirMZVNKx5rHUkDVTqlAceu2Cu4x0l2blE5Zlr9OepJ1MpCHBGxNm7LZ5w");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-primary text-base font-medium leading-normal">Anna Kowalski</h1>
+<p class="text-text-secondary text-sm font-normal leading-normal">Groomer</p>
+</div>
+</div>
+<nav class="mt-4 flex flex-col gap-2">
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<p class="text-sm font-medium leading-normal">Appointments</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg bg-primary/20 px-3 py-2 text-text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">pets</span>
+<p class="text-sm font-medium leading-normal">Customers</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">cut</span>
+<p class="text-sm font-medium leading-normal">Services</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">badge</span>
+<p class="text-sm font-medium leading-normal">Staff</p>
+</a>
+</nav>
+</div>
+<div class="mt-auto flex flex-col gap-1">
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Settings</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium leading-normal">Log out</p>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto p-8">
+<div class="mx-auto max-w-5xl">
+<!-- Page Heading & Main Action Button -->
+<div class="flex flex-wrap items-center justify-between gap-4">
+<h1 class="text-4xl font-black leading-tight tracking-[-0.033em]">Customer Profile</h1>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-xl bg-primary px-5 h-12 text-base font-bold leading-normal tracking-[0.015em] text-text-primary hover:opacity-90">
+<span class="material-symbols-outlined">add</span>
+<span class="truncate">Book New Appointment</span>
+</button>
+</div>
+<!-- Profile Header -->
+<div class="mt-8 rounded-xl border border-border-light bg-white p-6 @container">
+<div class="flex w-full flex-col gap-6 @[520px]:flex-row @[520px]:items-center @[520px]:justify-between">
+<div class="flex items-center gap-6">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32 flex-shrink-0" data-alt="Photo of Buddy, a golden retriever" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBN9mCCE33j875SIZ7lhqjqtASp7eYMgiF9x6quNveZ6qZTSOVis2eihkpLExueP-sTs4sqOI0oynRdXtZVLCVicRgSFV-C_dKiVNxb7JK5np3sQBVrdQoooU48BjMSwT1gfz0lwSzLmx6ZpTb0DLMPyJ7BGM6Ci_upAQo4XidufEvygqqlyE2nI_a-8yX-uEmYASyn22Y9indMoXWlS4YkmgGRUA6Y4zxOLy82RV0Em9SapUg7_4a3fxy84dKh_pBbP4foMlPv7Q");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-2xl font-bold leading-tight tracking-[-0.015em] text-text-primary">Buddy</p>
+<p class="text-base font-normal leading-normal text-text-secondary">Golden Retriever, 5 years old</p>
+<p class="text-base font-normal leading-normal text-text-secondary">Owner: John Smith</p>
+</div>
+</div>
+<div class="flex w-full max-w-[480px] gap-3 @[480px]:w-auto">
+<button class="flex h-10 flex-1 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-gray-100 px-4 text-sm font-bold leading-normal tracking-[0.015em] text-text-primary hover:bg-gray-200 @[480px]:flex-auto">
+<span class="material-symbols-outlined text-base">edit</span>
+<span class="truncate">Edit Profile</span>
+</button>
+<button class="flex h-10 flex-1 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-red-100 px-4 text-sm font-bold leading-normal tracking-[0.015em] text-red-700 hover:bg-red-200 @[480px]:flex-auto">
+<span class="material-symbols-outlined text-base">delete</span>
+<span class="truncate">Delete Profile</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Information Cards Grid -->
+<div class="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-3">
+<!-- Left Column -->
+<div class="flex flex-col gap-8 lg:col-span-2">
+<!-- Health & Behavior Card -->
+<div class="rounded-xl border border-border-light bg-white p-6">
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">Health &amp; Behavior</h2>
+<div class="mt-4 space-y-4">
+<div class="flex items-start gap-3 rounded-lg border border-yellow-300 bg-warning p-3">
+<span class="material-symbols-outlined mt-1 text-yellow-600">warning</span>
+<div>
+<h3 class="font-bold text-text-primary">Allergies</h3>
+<p class="text-text-secondary">Mild skin allergy to certain shampoos. Use hypoallergenic products only.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined mt-1 text-text-secondary">sentiment_very_dissatisfied</span>
+<div>
+<h3 class="font-bold text-text-primary">Behavioral Notes</h3>
+<p class="text-text-secondary">Anxious around loud noises, especially dryers. Prefers a quiet corner. Friendly with other dogs.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined mt-1 text-text-secondary">vaccines</span>
+<div>
+<h3 class="font-bold text-text-primary">Vet Information</h3>
+<p class="text-text-secondary">Dr. Emily Carter, (555) 123-4567</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Grooming Details Card -->
+<div class="rounded-xl border border-border-light bg-white p-6">
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">Grooming Details</h2>
+<div class="mt-4 space-y-4">
+<div>
+<h3 class="font-bold text-text-primary">Preferences</h3>
+<div class="mt-2 flex flex-wrap gap-2">
+<span class="rounded-full bg-secondary/30 px-3 py-1 text-sm font-medium text-text-primary">Short Cut</span>
+<span class="rounded-full bg-secondary/30 px-3 py-1 text-sm font-medium text-text-primary">Nail Trim</span>
+<span class="rounded-full bg-secondary/30 px-3 py-1 text-sm font-medium text-text-primary">Teeth Brushing</span>
+</div>
+</div>
+<div>
+<h3 class="font-bold text-text-primary">Special Instructions</h3>
+<p class="text-text-secondary">Please be extra gentle when trimming nails on the front paws. Give a treat after the bath to keep him calm.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="lg:col-span-1">
+<!-- Owner Information Card -->
+<div class="rounded-xl border border-border-light bg-white p-6">
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">Owner Information</h2>
+<div class="mt-4 space-y-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-text-secondary">person</span>
+<p class="text-text-primary">John Smith</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-text-secondary">call</span>
+<p class="text-text-primary">(555) 987-6543</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-text-secondary">email</span>
+<p class="text-text-primary">john.smith@example.com</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined mt-1 text-text-secondary">home</span>
+<p class="text-text-primary">123 Puppy Lane, Barkington, PA 19000</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Appointment History -->
+<div class="mt-8">
+<h2 class="text-2xl font-bold leading-tight tracking-[-0.015em] mb-4">Appointment History</h2>
+<div class="overflow-x-auto rounded-xl border border-border-light bg-white">
+<table class="min-w-full divide-y divide-border-light text-left">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-3 text-xs font-bold uppercase tracking-wider text-text-secondary" scope="col">Date</th>
+<th class="px-6 py-3 text-xs font-bold uppercase tracking-wider text-text-secondary" scope="col">Service</th>
+<th class="px-6 py-3 text-xs font-bold uppercase tracking-wider text-text-secondary" scope="col">Groomer</th>
+<th class="px-6 py-3 text-xs font-bold uppercase tracking-wider text-text-secondary" scope="col">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-light">
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Oct 26, 2023</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Full Groom</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Anna K.</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800">Completed</span>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Aug 15, 2023</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Bath &amp; Brush</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Mike T.</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800">Completed</span>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Jun 02, 2023</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Full Groom</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Anna K.</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800">Completed</span>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Apr 11, 2023</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Nail Trim</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-text-primary">Self-Service</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-red-100 px-2.5 py-0.5 text-xs font-medium text-red-800">Cancelled</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

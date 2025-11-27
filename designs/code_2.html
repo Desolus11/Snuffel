@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Snuffel Snoetjes - Manage Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#A8D8C9",
+                        "secondary": "#D2B48C",
+                        "accent": "#FFFACD",
+                        "background-light": "#F9F9F9",
+                        "background-dark": "#1f2925",
+                        "text-primary": "#4A4A4A",
+                        "text-secondary": "#B0B0B0",
+                        "dark-text-primary": "#E0E0E0",
+                        "dark-text-secondary": "#9E9E9E",
+                        "dark-surface": "#2d3a35"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex flex-1">
+<!-- SideNavBar -->
+<aside class="flex flex-col w-64 p-4 bg-white dark:bg-dark-surface border-r border-gray-200 dark:border-gray-700">
+<div class="flex flex-col gap-4">
+<div class="flex gap-3 items-center px-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="A playful abstract logo for Snuffel Snoetjes, featuring soft shapes and pastel colors." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAJZJZ1aKB8ezOiAajpPE8iAXdJalaiy45ZMEP_c9zqfoHMBquuH_CcGMzcyKyCLIC0O8082zN84IaMRjEN3ugWQBcZp3uqqx2ipxFtxSftKmSZ_jUq0G9ik8KqHgQURwdQYJb8UftX4uDWnBcn4wRphkFW74_jrh7gwIYLxNofx__9P-Bs97mtX39x3Dbl_T5EA-U0boDGAWRqDAaRoFWdUDf6yJphF9PLTrq95UR-M3KmG7eyNFXZrHg-WUxQCykumY766piRvA");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-primary dark:text-dark-text-primary text-base font-bold leading-normal">Snuffel Snoetjes</h1>
+<p class="text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">Staff Dashboard</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-6">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-primary dark:text-dark-text-primary hover:bg-gray-100 dark:hover:bg-dark-surface-hover" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-dark-text-primary">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-primary dark:text-dark-text-primary hover:bg-gray-100 dark:hover:bg-dark-surface-hover" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-dark-text-primary">calendar_month</span>
+<p class="text-sm font-medium leading-normal">Appointments</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-primary dark:text-dark-text-primary hover:bg-gray-100 dark:hover:bg-dark-surface-hover" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-dark-text-primary">group</span>
+<p class="text-sm font-medium leading-normal">Clients</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-text-primary dark:bg-primary/30 dark:text-dark-text-primary" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-dark-text-primary" style="font-variation-settings: 'FILL' 1;">cut</span>
+<p class="text-sm font-bold leading-normal">Services</p>
+</a>
+</nav>
+</div>
+<div class="mt-auto flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-primary dark:text-dark-text-primary hover:bg-gray-100 dark:hover:bg-dark-surface-hover" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-dark-text-primary">settings</span>
+<p class="text-sm font-medium leading-normal">Settings</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-primary dark:text-dark-text-primary hover:bg-gray-100 dark:hover:bg-dark-surface-hover" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-dark-text-primary">logout</span>
+<p class="text-sm font-medium leading-normal">Log out</p>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8">
+<div class="max-w-7xl mx-auto">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between items-center gap-4 mb-6">
+<div class="flex flex-col gap-1">
+<p class="text-text-primary dark:text-dark-text-primary text-4xl font-black leading-tight tracking-tight">Manage Services</p>
+<p class="text-text-secondary dark:text-dark-text-secondary text-base font-normal leading-normal">Add, edit, or delete grooming services offered to clients.</p>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-12 px-6 bg-primary text-text-primary text-sm font-bold leading-normal tracking-wide shadow-sm hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="truncate">Add New Service</span>
+</button>
+</div>
+<!-- SearchBar -->
+<div class="mb-6">
+<label class="flex flex-col min-w-40 h-12 w-full max-w-sm">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-text-secondary dark:text-dark-text-secondary flex border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-surface items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-primary dark:text-dark-text-primary focus:outline-none focus:ring-2 focus:ring-primary border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-surface h-full placeholder:text-text-secondary dark:placeholder:text-dark-text-secondary px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search by service name..." value=""/>
+</div>
+</label>
+</div>
+<!-- Table -->
+<div class="@container">
+<div class="flex overflow-hidden rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-surface">
+<table class="flex-1">
+<thead>
+<tr class="bg-gray-50 dark:bg-dark-surface/50 border-b border-gray-200 dark:border-gray-700">
+<th class="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-dark-text-secondary w-2/6">Service Name</th>
+<th class="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-dark-text-secondary w-2/6">Description</th>
+<th class="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-dark-text-secondary">Duration</th>
+<th class="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-dark-text-secondary">Price</th>
+<th class="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-dark-text-secondary">Status</th>
+<th class="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-text-secondary dark:text-dark-text-secondary">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-t border-gray-200 dark:border-gray-700">
+<td class="h-[72px] px-6 py-4 text-text-primary dark:text-dark-text-primary text-sm font-medium leading-normal">Puppy's First Groom</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">A gentle introduction to grooming for your new puppy.</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">60 min</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">€55</td>
+<td class="h-[72px] px-6 py-4 text-sm font-normal leading-normal">
+<span class="inline-flex items-center rounded-full bg-primary/30 px-3 py-1 text-sm font-medium text-text-primary dark:text-dark-text-primary">Active</span>
+</td>
+<td class="h-[72px] px-6 py-4 text-sm font-bold leading-normal">
+<div class="flex items-center gap-4">
+<button class="text-secondary hover:text-secondary/80"><span class="material-symbols-outlined">edit</span></button>
+<button class="text-text-secondary hover:text-red-500"><span class="material-symbols-outlined">delete</span></button>
+</div>
+</td>
+</tr>
+<tr class="border-t border-gray-200 dark:border-gray-700">
+<td class="h-[72px] px-6 py-4 text-text-primary dark:text-dark-text-primary text-sm font-medium leading-normal">Full Groom &amp; Haircut</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">Includes bath, blow-dry, haircut, and nail trimming.</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">120 min</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">€85</td>
+<td class="h-[72px] px-6 py-4 text-sm font-normal leading-normal">
+<span class="inline-flex items-center rounded-full bg-primary/30 px-3 py-1 text-sm font-medium text-text-primary dark:text-dark-text-primary">Active</span>
+</td>
+<td class="h-[72px] px-6 py-4 text-sm font-bold leading-normal">
+<div class="flex items-center gap-4">
+<button class="text-secondary hover:text-secondary/80"><span class="material-symbols-outlined">edit</span></button>
+<button class="text-text-secondary hover:text-red-500"><span class="material-symbols-outlined">delete</span></button>
+</div>
+</td>
+</tr>
+<tr class="border-t border-gray-200 dark:border-gray-700">
+<td class="h-[72px] px-6 py-4 text-text-primary dark:text-dark-text-primary text-sm font-medium leading-normal">Bath &amp; Tidy</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">A refreshing bath and light trim to keep them neat.</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">75 min</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">€65</td>
+<td class="h-[72px] px-6 py-4 text-sm font-normal leading-normal">
+<span class="inline-flex items-center rounded-full bg-primary/30 px-3 py-1 text-sm font-medium text-text-primary dark:text-dark-text-primary">Active</span>
+</td>
+<td class="h-[72px] px-6 py-4 text-sm font-bold leading-normal">
+<div class="flex items-center gap-4">
+<button class="text-secondary hover:text-secondary/80"><span class="material-symbols-outlined">edit</span></button>
+<button class="text-text-secondary hover:text-red-500"><span class="material-symbols-outlined">delete</span></button>
+</div>
+</td>
+</tr>
+<tr class="border-t border-gray-200 dark:border-gray-700">
+<td class="h-[72px] px-6 py-4 text-text-primary dark:text-dark-text-primary text-sm font-medium leading-normal">Nail Trimming</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">Quick and essential nail care for happy paws.</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">15 min</td>
+<td class="h-[72px] px-6 py-4 text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">€20</td>
+<td class="h-[72px] px-6 py-4 text-sm font-normal leading-normal">
+<span class="inline-flex items-center rounded-full bg-gray-200 dark:bg-gray-600 px-3 py-1 text-sm font-medium text-text-secondary dark:text-dark-text-secondary">Inactive</span>
+</td>
+<td class="h-[72px] px-6 py-4 text-sm font-bold leading-normal">
+<div class="flex items-center gap-4">
+<button class="text-secondary hover:text-secondary/80"><span class="material-symbols-outlined">edit</span></button>
+<button class="text-text-secondary hover:text-red-500"><span class="material-symbols-outlined">delete</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- EmptyState (Example, would be shown conditionally) -->
+<!-- <div class="flex flex-col items-center justify-center py-20 bg-accent/20 rounded-xl mt-8">
+                        <div class="flex flex-col items-center gap-6">
+                            <div class="text-primary text-7xl"><span class="material-symbols-outlined" style="font-size: inherit;">pets</span></div>
+                            <div class="flex max-w-md flex-col items-center gap-2 text-center">
+                                <p class="text-text-primary dark:text-dark-text-primary text-xl font-bold leading-tight tracking-tight">No Services Yet!</p>
+                                <p class="text-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-normal">It looks like you haven't added any services. Get started by adding your first one.</p>
+                            </div>
+                            <button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-12 px-6 bg-primary text-text-primary text-sm font-bold leading-normal tracking-wide shadow-sm hover:opacity-90 transition-opacity">
+                                <span class="material-symbols-outlined">add_circle</span>
+                                <span class="truncate">Add Your First Service</span>
+                            </button>
+                        </div>
+                    </div> -->
+</div>
+</main>
+</div>
+</div>
+</body></html>

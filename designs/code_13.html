@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Snuffel Snoetjes - Appointment Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#A8D8C8", // Mint Green
+                        "secondary": "#D2B48C", // Light Brown
+                        "accent": "#FFFACD", // Soft Yellow
+                        "background-light": "#FDFBF6", // Off-White
+                        "background-dark": "#2a2a2a",
+                        "text-light": "#4F4F4F", // Charcoal Grey
+                        "text-dark": "#FDFBF6",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.75rem", // 12px
+                        "lg": "1rem", // 16px
+                        "xl": "1.5rem", // 24px
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="w-64 flex-shrink-0 bg-white dark:bg-gray-800 shadow-md hidden lg:block">
+<div class="flex h-full flex-col justify-between p-4">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 px-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Snuffel Snoetjes logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2_lo_bxupJ7ttyq3wqUiemxDEIZNoRJmVdjZdMyvMHPmRxrm5ZZ8cXiM46cOgiYTk0NBJJPtkuluqvH7-MqUuKXpacr9t5PmEhvfvWohmdOEFlHv83zeST-ik4AfhKRjTTz9155___jW1MF2oKJIQIXzlOp32BJmUQWYAUJpTOytZ3ziPJ9VRtuG0QC8zVXq9Kfft51BAo1V58_qQI0HxW8qqTilYy0Eh-Le9a7MbIXllzxxeMwK6Le9qGPa0ucAWVvOgZolb5Q");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-light dark:text-text-dark text-base font-bold leading-normal">Snuffel Snoetjes</h1>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Staff Dashboard</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-primary/20 rounded-lg" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/30 text-text-light dark:text-text-dark font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<p class="text-sm font-medium leading-normal">Appointments</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-primary/20 rounded-lg" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-sm font-medium leading-normal">Clients</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-primary/20 rounded-lg" href="#">
+<span class="material-symbols-outlined">cut</span>
+<p class="text-sm font-medium leading-normal">Services</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-primary/20 rounded-lg" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<p class="text-sm font-medium leading-normal">Reports</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-primary/20 rounded-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Settings</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-primary/20 rounded-lg" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium leading-normal">Log Out</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-4 sm:p-6 lg:p-10">
+<div class="max-w-7xl mx-auto">
+<!-- PageHeading & ButtonGroup -->
+<header class="flex flex-col sm:flex-row flex-wrap justify-between items-start sm:items-center gap-4 mb-8">
+<h1 class="text-text-light dark:text-text-dark text-4xl font-black leading-tight tracking-[-0.033em]">Appointment for Fido</h1>
+<div class="flex flex-1 sm:flex-none gap-3 flex-wrap justify-start sm:justify-end w-full sm:w-auto">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-700 text-text-light dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-300 dark:hover:bg-gray-600">
+<span class="truncate">Cancel</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary text-text-light text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90">
+<span class="truncate">Reschedule</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90">
+<span class="truncate">Mark as Complete</span>
+</button>
+</div>
+</header>
+<!-- Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Left Column -->
+<div class="lg:col-span-1 flex flex-col gap-6">
+<!-- ProfileHeader (Dog) -->
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<div class="flex flex-col items-center text-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32 mb-4 ring-4 ring-primary/50" data-alt="A photo of Fido, a golden retriever" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-UC09Q5GEI7RoyVAw_ILG0l3SJ-qrBb7j12_sfz8NE83LvRNA1zHU73YyENTjSfTjePN1XfhQeEwxy-EOqvewxJEMgGzEtPnfWaBprjkFqtIa1hq3opYLvqu5Z6hhD5s9S7Yms-dm4MIEBU4Y7WVjS-qLTYzxRIe2wZrxkWgLJJuwwWfUqWXfQjJl2jJ_4WL_TGFtvhI-XI3soBWyuqjSyA3vWG83Vjr9k4ButgSQyLqdYWnEWh3XkJP34dk54oFmrHigYfi8eg");'></div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em]">Fido</h2>
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal">Golden Retriever, 3 years old</p>
+<div class="flex gap-2 mt-2">
+<span class="text-xs font-semibold px-3 py-1 bg-accent text-gray-700 rounded-full">Anxious Dog</span>
+<span class="text-xs font-semibold px-3 py-1 bg-accent text-gray-700 rounded-full">Allergies</span>
+</div>
+</div>
+</div>
+<!-- Owner Information Card -->
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Owner Information</h3>
+<div class="space-y-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">person</span>
+<p class="text-text-light dark:text-text-dark">Jane Doe</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">phone</span>
+<a class="text-text-light dark:text-text-dark hover:text-primary" href="tel:+1234567890">+1 (234) 567-890</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">email</span>
+<a class="text-text-light dark:text-text-dark hover:text-primary" href="mailto:jane.doe@example.com">jane.doe@example.com</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="lg:col-span-2 flex flex-col gap-6">
+<!-- Appointment Details -->
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Appointment Details</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Service</p>
+<p class="font-semibold text-text-light dark:text-text-dark">Full Groom &amp; Style</p>
+</div>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Date &amp; Time</p>
+<p class="font-semibold text-text-light dark:text-text-dark">October 26, 2023 at 2:00 PM</p>
+</div>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Duration</p>
+<p class="font-semibold text-text-light dark:text-text-dark">90 Minutes</p>
+</div>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Price</p>
+<p class="font-semibold text-text-light dark:text-text-dark">$85.00</p>
+</div>
+</div>
+</div>
+<!-- Groomer's Notes -->
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">Groomer's Notes</h3>
+<button class="flex items-center gap-1 text-sm font-bold text-primary hover:opacity-80">
+<span class="material-symbols-outlined text-base">edit</span>
+                                    Edit
+                                </button>
+</div>
+<div class="text-text-light dark:text-text-dark p-4 bg-background-light dark:bg-gray-700/50 rounded-lg min-h-[100px] border border-secondary/30">
+<p><strong>Owner's notes:</strong> Fido is a bit nervous around the clippers, especially near his ears. Please be extra gentle. He loves peanut butter treats!</p>
+<p class="mt-2"><strong>Groomer's additions:</strong> Used the quiet clippers and gave him plenty of breaks. Responded well to positive reinforcement.</p>
+</div>
+</div>
+<!-- Appointment History -->
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Appointment History</h3>
+<div class="space-y-2">
+<details class="group rounded-lg bg-background-light dark:bg-gray-700/50 transition-all duration-300">
+<summary class="flex justify-between items-center p-4 cursor-pointer list-none">
+<div class="font-semibold">July 15, 2023 - Bath &amp; Brush</div>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="p-4 border-t border-secondary/30">
+<p class="text-sm text-gray-500 dark:text-gray-400">Notes: Did well, a little shy at first. No matting found.</p>
+</div>
+</details>
+<details class="group rounded-lg bg-background-light dark:bg-gray-700/50 transition-all duration-300">
+<summary class="flex justify-between items-center p-4 cursor-pointer list-none">
+<div class="font-semibold">April 10, 2023 - Puppy's First Groom</div>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="p-4 border-t border-secondary/30">
+<p class="text-sm text-gray-500 dark:text-gray-400">Notes: Very playful and curious. Introduced to all tools slowly. A very good boy!</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

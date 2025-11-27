@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Snuffel Snoetjes - Professional Dog Grooming</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#A8D8C8",
+              "secondary": "#D2B48C",
+              "accent": "#FFFACD",
+              "background-light": "#FAF9F6",
+              "background-dark": "#36454F",
+              "text-light": "#36454F",
+              "text-dark": "#FAF9F6",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.75rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-secondary/20 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">pets</span>
+<h2 class="text-text-light dark:text-text-dark text-xl font-bold leading-tight tracking-[-0.015em]">Snuffel Snoetjes</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">About</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Book Now</span>
+</button>
+</div>
+<div class="md:hidden">
+<button class="text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-20">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-xl items-center justify-center p-8 text-center" data-alt="A heartwarming photo of several happy, well-groomed dogs playing together in a bright, clean space." style='background-image: linear-gradient(rgba(54, 69, 79, 0.3) 0%, rgba(54, 69, 79, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBP_kNje7e-XPNh9Yim_0KeMz_ZS7gMzdU8ujKD5L02iD7PDkKk11HwFkBtAr37ti5aClF0l8Zo6_E5FuPxlpD4WtOtmkd6i_BHgmhAwuW004zBXKALMGhd1y5YqJrAtQRtbNusBPY22zBUU7trGsOOaQTeAB2WzT9fV5fJDd2xqmH2jC76iimO37Z89uSiyo6p4w-hEyB82Yi0lDkLLMCUFrQN2HiAdgWnRw0X2hf9au_u5JF31fiPXrkMyIz1RbaJ3zvk1Nybvw");'>
+<div class="flex flex-col gap-4">
+<h1 class="text-white text-4xl md:text-6xl font-black leading-tight tracking-[-0.033em]">Snuffel Snoetjes</h1>
+<h2 class="text-white text-lg md:text-xl font-normal leading-normal">Professional grooming with a gentle touch</h2>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Action Panel -->
+<section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 -mt-16 relative z-10">
+<div class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm shadow-lg rounded-xl p-6 md:p-8 border border-secondary/20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<button class="flex w-full items-center justify-center gap-2 overflow-hidden rounded-lg h-14 px-5 bg-primary text-text-light text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">calendar_add_on</span>
+<span class="truncate">Book an Appointment</span>
+</button>
+<button class="flex w-full items-center justify-center gap-2 overflow-hidden rounded-lg h-14 px-5 bg-secondary/80 dark:bg-secondary/50 text-text-light text-base font-bold leading-normal tracking-[0.015em] hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined">event_note</span>
+<span class="truncate">View Appointment</span>
+</button>
+<button class="flex w-full items-center justify-center gap-2 overflow-hidden rounded-lg h-14 px-5 bg-transparent border-2 border-secondary/50 text-text-light dark:text-text-dark text-base font-bold leading-normal tracking-[0.015em] hover:bg-secondary/20 transition-colors">
+<span class="material-symbols-outlined">event_busy</span>
+<span class="truncate">Cancel Appointment</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Services Preview Section -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] text-center mb-12">How We Pamper Your Pup</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4 p-6 bg-secondary/10 dark:bg-secondary/20 rounded-xl text-center items-center">
+<div class="bg-primary/80 rounded-full p-4 inline-flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-4xl text-text-light">shower</span>
+</div>
+<h3 class="text-text-light dark:text-text-dark text-xl font-bold">The Full Snoet</h3>
+<p class="text-text-light/80 dark:text-text-dark/80 text-sm leading-relaxed">A complete session from nose to tail, including a bath, haircut, nail trim, and ear cleaning for a totally refreshed pup.</p>
+<a class="text-primary font-bold text-sm hover:underline" href="#">Learn More</a>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-secondary/10 dark:bg-secondary/20 rounded-xl text-center items-center">
+<div class="bg-primary/80 rounded-full p-4 inline-flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-4xl text-text-light">bubble_chart</span>
+</div>
+<h3 class="text-text-light dark:text-text-dark text-xl font-bold">Wash &amp; Fluff</h3>
+<p class="text-text-light/80 dark:text-text-dark/80 text-sm leading-relaxed">A refreshing bath with premium shampoo, followed by a professional blow-dry and brush-out for a soft, shiny coat.</p>
+<a class="text-primary font-bold text-sm hover:underline" href="#">Learn More</a>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-secondary/10 dark:bg-secondary/20 rounded-xl text-center items-center">
+<div class="bg-primary/80 rounded-full p-4 inline-flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-4xl text-text-light">cruelty_free</span>
+</div>
+<h3 class="text-text-light dark:text-text-dark text-xl font-bold">Puppy's First Groom</h3>
+<p class="text-text-light/80 dark:text-text-dark/80 text-sm leading-relaxed">A gentle and positive introduction to grooming for your new furry family member to build their confidence and comfort.</p>
+<a class="text-primary font-bold text-sm hover:underline" href="#">Learn More</a>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="bg-primary/20 dark:bg-primary/10 py-16 md:py-24">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] text-center mb-12">Happy Pups, Happy Parents</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-background-light dark:bg-background-dark/80 p-6 rounded-xl flex flex-col items-start gap-4 shadow-sm">
+<div class="flex text-accent">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+</div>
+<blockquote class="text-text-light/90 dark:text-text-dark/90 italic">"Our very anxious dog always comes back happy and looking amazing. The team here is so patient and kind!"</blockquote>
+<footer class="font-bold text-text-light dark:text-text-dark">- Sarah &amp; Max</footer>
+</div>
+<div class="bg-background-light dark:bg-background-dark/80 p-6 rounded-xl flex flex-col items-start gap-4 shadow-sm">
+<div class="flex text-accent">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+</div>
+<blockquote class="text-text-light/90 dark:text-text-dark/90 italic">"Absolutely the best grooming service in town. They pay so much attention to detail. Highly recommended!"</blockquote>
+<footer class="font-bold text-text-light dark:text-text-dark">- Mike &amp; Bella</footer>
+</div>
+<div class="bg-background-light dark:bg-background-dark/80 p-6 rounded-xl flex flex-col items-start gap-4 shadow-sm">
+<div class="flex text-accent">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+</div>
+<blockquote class="text-text-light/90 dark:text-text-dark/90 italic">"It was our puppy's first time and they made him feel so safe. He looks adorable and can't wait to come back."</blockquote>
+<footer class="font-bold text-text-light dark:text-text-dark">- Chloe &amp; Oscar</footer>
+</div>
+</div>
+</div>
+</section>
+<!-- Information Section -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] text-center mb-12">Visit Us</h2>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+<div class="bg-secondary/10 dark:bg-secondary/20 p-8 rounded-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<h3 class="text-xl font-bold mb-4 text-text-light dark:text-text-dark flex items-center gap-2"><span class="material-symbols-outlined text-primary">schedule</span>Opening Hours</h3>
+<ul class="space-y-2 text-text-light/80 dark:text-text-dark/80">
+<li class="flex justify-between"><span>Monday - Friday</span> <span>9:00 AM - 6:00 PM</span></li>
+<li class="flex justify-between"><span>Saturday</span> <span>10:00 AM - 4:00 PM</span></li>
+<li class="flex justify-between"><span>Sunday</span> <span class="text-red-500/80">Closed</span></li>
+</ul>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-4 text-text-light dark:text-text-dark flex items-center gap-2"><span class="material-symbols-outlined text-primary">contact_support</span>Contact Info</h3>
+<ul class="space-y-2 text-text-light/80 dark:text-text-dark/80">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span><span>123 Puppy Lane, Dogtown</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">phone</span><span>(123) 456-7890</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span><span>hello@snoetjes.com</span></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="h-80 md:h-full w-full rounded-xl overflow-hidden">
+<div class="w-full h-full bg-cover bg-center" data-alt="A map showing the location of the Snuffel Snoetjes grooming salon in a friendly neighborhood." data-location="Amsterdam" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_lXvC-72uxePyFQ0Y67dEofWNdH7sDNlVv3HV58tn3xiCmJhqR-llyT6RQElrQPu_RmfZCLRBBAMO9v9n-TDSP-fHuDjmWB-TWn6_d9Vvk51Xr9j2g3QDVJmocdMbDHDX6-4a82rEkeQWouiHAqmO8e6dyoX2-Ywww96LirnrrrnROnUzn2zH0ES9gfmgmhQKMuctuXeXcqnKv3uSzNmr1b_rxgMn2E8IQWZPlN59EVXi8GJm0u4PzeQY0me5bRPcryBURyuggw")'></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-secondary/20 dark:bg-secondary/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-text-light/70 dark:text-text-dark/70">© 2024 Snuffel Snoetjes. All Rights Reserved.</p>
+<div class="flex items-center gap-4">
+<a class="text-text-light/70 dark:text-text-dark/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">Facebook</a>
+<a class="text-text-light/70 dark:text-text-dark/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="text-text-light/70 dark:text-text-dark/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">Twitter</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Book an Appointment - Snuffel Snoetjes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2bee9d",
+              "background-light": "#f6f8f7",
+              "background-dark": "#10221a",
+              "brand-mint": "#A8D8C9",
+              "brand-light-brown": "#D2B48C",
+              "brand-soft-yellow": "#FFFACD",
+              "brand-off-white": "#FAF8F5",
+              "brand-charcoal": "#4A4A4A",
+              "brand-soft-gray": "#B0B0B0",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            @apply font-display bg-brand-off-white dark:bg-background-dark text-brand-charcoal dark:text-gray-200;
+        }
+        .selected-card {
+            @apply border-brand-mint ring-2 ring-brand-mint;
+        }
+        .checkbox-card:checked + label {
+            @apply border-brand-mint ring-2 ring-brand-mint;
+        }
+    </style>
+</head>
+<body class="group/design-root" style="--radio-dot-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27%234A4A4A%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3ccircle cx=%278%27 cy=%278%27 r=%273%27/%3e%3c/svg%3e');">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5 md:px-10 lg:px-40">
+<div class="layout-content-container flex w-full max-w-6xl flex-1 flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f4f3] px-4 py-3 md:px-10">
+<div class="flex items-center gap-4 text-brand-charcoal">
+<div class="size-6 text-brand-mint">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-brand-charcoal text-lg font-bold leading-tight tracking-[-0.015em] dark:text-gray-100">Snuffel Snoetjes</h2>
+</div>
+<div class="hidden flex-1 justify-end gap-8 md:flex">
+<div class="flex items-center gap-9">
+<a class="text-brand-charcoal dark:text-gray-300 text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-brand-charcoal dark:text-gray-300 text-sm font-medium leading-normal" href="#">Services</a>
+<a class="text-brand-charcoal dark:text-gray-300 text-sm font-medium leading-normal" href="#">About Us</a>
+<a class="text-brand-charcoal dark:text-gray-300 text-sm font-medium leading-normal" href="#">Contact</a>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 py-8 md:px-10 md:py-12">
+<div class="mx-auto flex max-w-5xl flex-col gap-8">
+<div class="flex flex-col gap-3">
+<div class="flex justify-between gap-6">
+<p class="text-brand-charcoal dark:text-gray-200 text-base font-medium leading-normal">Step 1 of 4: Select Service</p>
+</div>
+<div class="rounded-full bg-[#f0f4f3] dark:bg-gray-700">
+<div class="h-2 rounded-full bg-brand-mint" style="width: 25%;"></div>
+</div>
+</div>
+<div class="flex flex-wrap justify-between gap-3">
+<div class="flex min-w-72 flex-col gap-2">
+<p class="text-brand-charcoal dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Choose Your Grooming Service</p>
+<p class="text-brand-soft-gray dark:text-gray-400 text-base font-normal leading-normal">What can we help your furry friend with today?</p>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+<div class="flex flex-col gap-8 lg:col-span-2">
+<div class="flex flex-col gap-3">
+<label class="flex cursor-pointer items-start gap-4 rounded-xl border border-solid border-[#e0e0e0] bg-white p-5 transition-all hover:shadow-md dark:border-gray-700 dark:bg-gray-800 selected-card">
+<div class="mt-1 flex h-10 w-10 items-center justify-center rounded-full bg-brand-soft-yellow/50 text-brand-light-brown">
+<span class="material-symbols-outlined">shower</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-brand-charcoal dark:text-white text-base font-bold leading-normal">Full Groom</p>
+<p class="text-brand-soft-gray dark:text-gray-400 text-sm font-normal leading-normal">Includes bath, haircut, nail trim &amp; ear cleaning.</p>
+<p class="mt-1 text-sm font-medium text-brand-charcoal dark:text-gray-300">120 min | €90</p>
+</div>
+<input checked="" class="h-5 w-5 border-2 border-[#dbe6e1] bg-transparent text-transparent checked:border-brand-charcoal checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0 checked:focus:border-brand-charcoal dark:border-gray-600 dark:checked:border-gray-200" name="service_selection" type="radio"/>
+</label>
+<label class="flex cursor-pointer items-start gap-4 rounded-xl border border-solid border-[#e0e0e0] bg-white p-5 transition-all hover:shadow-md dark:border-gray-700 dark:bg-gray-800">
+<div class="mt-1 flex h-10 w-10 items-center justify-center rounded-full bg-brand-soft-yellow/50 text-brand-light-brown">
+<span class="material-symbols-outlined">bubble_chart</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-brand-charcoal dark:text-white text-base font-bold leading-normal">Bath &amp; Brush</p>
+<p class="text-brand-soft-gray dark:text-gray-400 text-sm font-normal leading-normal">A refreshing wash and thorough brushing.</p>
+<p class="mt-1 text-sm font-medium text-brand-charcoal dark:text-gray-300">60 min | €50</p>
+</div>
+<input class="h-5 w-5 border-2 border-[#dbe6e1] bg-transparent text-transparent checked:border-brand-charcoal checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0 checked:focus:border-brand-charcoal dark:border-gray-600 dark:checked:border-gray-200" name="service_selection" type="radio"/>
+</label>
+<label class="flex cursor-pointer items-start gap-4 rounded-xl border border-solid border-[#e0e0e0] bg-white p-5 transition-all hover:shadow-md dark:border-gray-700 dark:bg-gray-800">
+<div class="mt-1 flex h-10 w-10 items-center justify-center rounded-full bg-brand-soft-yellow/50 text-brand-light-brown">
+<span class="material-symbols-outlined">pets</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-brand-charcoal dark:text-white text-base font-bold leading-normal">Puppy's First Groom</p>
+<p class="text-brand-soft-gray dark:text-gray-400 text-sm font-normal leading-normal">A gentle introduction to grooming for your new pup.</p>
+<p class="mt-1 text-sm font-medium text-brand-charcoal dark:text-gray-300">75 min | €65</p>
+</div>
+<input class="h-5 w-5 border-2 border-[#dbe6e1] bg-transparent text-transparent checked:border-brand-charcoal checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0 checked:focus:border-brand-charcoal dark:border-gray-600 dark:checked:border-gray-200" name="service_selection" type="radio"/>
+</label>
+</div>
+<div class="flex flex-col">
+<h2 class="text-brand-charcoal dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">Optional Add-ons</h2>
+<div class="flex flex-col gap-3">
+<div class="relative">
+<input class="peer sr-only checkbox-card" id="addon1" type="checkbox"/>
+<label class="flex cursor-pointer items-center gap-4 rounded-xl border border-solid border-[#e0e0e0] bg-white p-4 transition-all hover:shadow-md dark:border-gray-700 dark:bg-gray-800" for="addon1">
+<div class="flex grow flex-col">
+<p class="text-brand-charcoal dark:text-white text-sm font-medium leading-normal">Nail Grinding</p>
+<p class="text-brand-soft-gray dark:text-gray-400 text-sm font-normal leading-normal">+15 min | €15</p>
+</div>
+<div class="flex h-5 w-5 items-center justify-center rounded border-2 border-[#dbe6e1] bg-transparent peer-checked:border-brand-mint peer-checked:bg-brand-mint dark:border-gray-600 dark:peer-checked:border-brand-mint">
+<span class="material-symbols-outlined text-sm text-white">check</span>
+</div>
+</label>
+</div>
+<div class="relative">
+<input class="peer sr-only checkbox-card" id="addon2" type="checkbox"/>
+<label class="flex cursor-pointer items-center gap-4 rounded-xl border border-solid border-[#e0e0e0] bg-white p-4 transition-all hover:shadow-md dark:border-gray-700 dark:bg-gray-800" for="addon2">
+<div class="flex grow flex-col">
+<p class="text-brand-charcoal dark:text-white text-sm font-medium leading-normal">Paw Balm Treatment</p>
+<p class="text-brand-soft-gray dark:text-gray-400 text-sm font-normal leading-normal">+10 min | €10</p>
+</div>
+<div class="flex h-5 w-5 items-center justify-center rounded border-2 border-[#dbe6e1] bg-transparent peer-checked:border-brand-mint peer-checked:bg-brand-mint dark:border-gray-600 dark:peer-checked:border-brand-mint">
+<span class="material-symbols-outlined text-sm text-white">check</span>
+</div>
+</label>
+</div>
+<div class="relative">
+<input class="peer sr-only checkbox-card" id="addon3" type="checkbox"/>
+<label class="flex cursor-pointer items-center gap-4 rounded-xl border border-solid border-[#e0e0e0] bg-white p-4 transition-all hover:shadow-md dark:border-gray-700 dark:bg-gray-800" for="addon3">
+<div class="flex grow flex-col">
+<p class="text-brand-charcoal dark:text-white text-sm font-medium leading-normal">Teeth Brushing</p>
+<p class="text-brand-soft-gray dark:text-gray-400 text-sm font-normal leading-normal">+15 min | €20</p>
+</div>
+<div class="flex h-5 w-5 items-center justify-center rounded border-2 border-[#dbe6e1] bg-transparent peer-checked:border-brand-mint peer-checked:bg-brand-mint dark:border-gray-600 dark:peer-checked:border-brand-mint">
+<span class="material-symbols-outlined text-sm text-white">check</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1">
+<div class="sticky top-10 rounded-xl bg-white p-6 shadow-sm dark:bg-gray-800">
+<h3 class="text-lg font-bold text-brand-charcoal dark:text-white">Your Appointment</h3>
+<div class="mt-4 space-y-3 border-b border-gray-200 pb-4 dark:border-gray-700">
+<div class="flex justify-between">
+<p class="text-sm text-brand-charcoal dark:text-gray-300">Full Groom</p>
+<p class="text-sm font-medium text-brand-charcoal dark:text-gray-200">€90</p>
+</div>
+</div>
+<div class="mt-4 flex justify-between">
+<p class="text-base font-bold text-brand-charcoal dark:text-white">Total</p>
+<p class="text-base font-bold text-brand-charcoal dark:text-white">€90</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 flex items-center justify-between border-t border-gray-200 pt-6 dark:border-gray-700">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-transparent text-brand-charcoal text-sm font-bold leading-normal tracking-[0.015em] hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-700">
+<span class="truncate">Back</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-brand-mint text-brand-charcoal text-base font-bold leading-normal tracking-[0.015em] transition-colors hover:bg-opacity-90">
+<span class="truncate">Next: Choose Date &amp; Time</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+</body></html>
